@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Kawiarnia Aromat - Najlepsza kawa w mieście</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Kawiarnia Aromat</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" data-lang-pl="Start" data-lang-en="Home">Start</a></li>
+                <li><a href="#about" data-lang-pl="O nas" data-lang-en="About">O nas</a></li>
+                <li><a href="#menu" data-lang-pl="Menu" data-lang-en="Menu">Menu</a></li>
+                <li><a href="#gallery" data-lang-pl="Galeria" data-lang-en="Gallery">Galeria</a></li>
+                <li><a href="#contact" data-lang-pl="Kontakt" data-lang-en="Contact">Kontakt</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="pl">
+                    <img src="https://flagcdn.com/w20/pl.png" alt="Polski"> PL
+                </button>
+                <button class="lang-btn" data-lang="en">
+                    <img src="https://flagcdn.com/w20/gb.png" alt="English"> EN
+                </button>
+            </div>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-lang-pl="Witaj w Kawiarni Aromat" data-lang-en="Welcome to Aromat Cafe">Witaj w Kawiarni Aromat</h1>
+            <p class="hero-subtitle" data-lang-pl="Miejsce, gdzie każda kawa ma swoją historię" data-lang-en="Where every coffee has its story">Miejsce, gdzie każda kawa ma swoją historię</p>
+            <a href="#menu" class="btn-primary" data-lang-pl="Zobacz nasze menu" data-lang-en="View our menu">Zobacz nasze menu</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-pl="O Nas" data-lang-en="About Us">O Nas</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-lang-pl="Kawiarnia Aromat to miejsce stworzone z pasji do doskonałej kawy. Od 2020 roku serwujemy najlepsze espresso, cappuccino i inne specjały kawowe, przygotowane z wyselekcjonowanych ziaren z całego świata." data-lang-en="Aromat Cafe is a place created from passion for perfect coffee. Since 2020, we've been serving the best espresso, cappuccino and other coffee specialties, made from selected beans from around the world.">Kawiarnia Aromat to miejsce stworzone z pasji do doskonałej kawy. Od 2020 roku serwujemy najlepsze espresso, cappuccino i inne specjały kawowe, przygotowane z wyselekcjonowanych ziaren z całego świata.</p>
+                    <p data-lang-pl="Nasz doświadczony zespół baristów zadba o to, aby każda kawa była perfekcyjna. Zapraszamy do przytulnego wnętrza, gdzie można odpocząć, popracować lub spotkać się ze znajomymi." data-lang-en="Our experienced team of baristas will ensure that every coffee is perfect. We invite you to our cozy interior, where you can relax, work or meet with friends.">Nasz doświadczony zespół baristów zadba o to, aby każda kawa była perfekcyjna. Zapraszamy do przytulnego wnętrza, gdzie można odpocząć, popracować lub spotkać się ze znajomymi.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <i class="fas fa-mug-hot"></i>
+                        <h3 data-lang-pl="Wysokiej jakości kawa" data-lang-en="High Quality Coffee">Wysokiej jakości kawa</h3>
+                        <p data-lang-pl="Ziarna z najlepszych plantacji" data-lang-en="Beans from the best plantations">Ziarna z najlepszych plantacji</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-heart"></i>
+                        <h3 data-lang-pl="Przygotowana z pasją" data-lang-en="Made with Passion">Przygotowana z pasją</h3>
+                        <p data-lang-pl="Doświadczeni baristowie" data-lang-en="Experienced baristas">Doświadczeni baristowie</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-wifi"></i>
+                        <h3 data-lang-pl="Darmowe WiFi" data-lang-en="Free WiFi">Darmowe WiFi</h3>
+                        <p data-lang-pl="Idealne miejsce do pracy" data-lang-en="Perfect place to work">Idealne miejsce do pracy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-pl="Nasze Menu" data-lang-en="Our Menu">Nasze Menu</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="menu-content">
+                <p class="menu-intro" data-lang-pl="Odkryj naszą bogatą ofertę kaw, deserów i przekąsek" data-lang-en="Discover our rich offer of coffees, desserts and snacks">Odkryj naszą bogatą ofertę kaw, deserów i przekąsek</p>
+                <div class="menu-pdf-container">
+                    <button id="openMenuBtn" class="btn-menu">
+                        <i class="fas fa-file-pdf"></i> <span data-lang-pl="Zobacz Menu" data-lang-en="View Menu">Zobacz Menu</span>
+                    </button>
+                </div>
+                
+                <div class="menu-preview">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Espresso</h4>
+                            <span class="price">8 zł</span>
+                        </div>
+                        <p>Klasyczne espresso z wysokiej jakości ziaren arabiki</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Cappuccino</h4>
+                            <span class="price">12 zł</span>
+                        </div>
+                        <p>Espresso z aksamitną pianką mleczną</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Latte</h4>
+                            <span class="price">13 zł</span>
+                        </div>
+                        <p>Delikatne espresso z dużą ilością mleka</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Flat White</h4>
+                            <span class="price">14 zł</span>
+                        </div>
+                        <p>Mocne espresso z mikropianką</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Americano</h4>
+                            <span class="price">10 zł</span>
+                        </div>
+                        <p>Espresso rozcieńczone gorącą wodą</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Ciasto domowe</h4>
+                            <span class="price">9 zł</span>
+                        </div>
+                        <p>Świeże ciasto dnia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-pl="Galeria" data-lang-en="Gallery">Galeria</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&q=80" alt="Aromat kawy">
+                    <div class="gallery-overlay">
+                        <h3>Aromat świeżej kawy</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80" alt="Cappuccino z latte art">
+                    <div class="gallery-overlay">
+                        <h3>Sztuka latte art</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&q=80" alt="Espresso">
+                    <div class="gallery-overlay">
+                        <h3>Perfekcyjne espresso</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=800&q=80" alt="Wnętrze kawiarni">
+                    <div class="gallery-overlay">
+                        <h3>Przytulne wnętrze</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80" alt="Ziarna kawy">
+                    <div class="gallery-overlay">
+                        <h3>Wyselekcjonowane ziarna</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Filiżanka kawy">
+                    <div class="gallery-overlay">
+                        <h3>Każdy detal ma znaczenie</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-lang-pl="Kontakt i Lokalizacja" data-lang-en="Contact & Location">Kontakt i Lokalizacja</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3 data-lang-pl="Adres" data-lang-en="Address">Adres</h3>
+                            <p>ul. Krakowska 25</p>
+                            <p>00-001 Warszawa</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3 data-lang-pl="Godziny otwarcia" data-lang-en="Opening Hours">Godziny otwarcia</h3>
+                            <p><span data-lang-pl="Pon-Pt" data-lang-en="Mon-Fri">Pon-Pt</span>: 7:00 - 20:00</p>
+                            <p><span data-lang-pl="Sob-Nie" data-lang-en="Sat-Sun">Sob-Nie</span>: 9:00 - 21:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3 data-lang-pl="Telefon" data-lang-en="Phone">Telefon</h3>
+                            <p>+48 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3 data-lang-pl="Email" data-lang-en="Email">Email</h3>
+                            <p>kontakt@kawiarniaaromat.pl</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3 data-lang-pl="Znajdź nas w sieci" data-lang-en="Find us online">Znajdź nas w sieci</h3>
+                        <div class="social-buttons">
+                            <a href="https://www.google.com/maps/search/?api=1&query=ul.+Krakowska+25+Warszawa" target="_blank" class="social-btn maps" title="Google Maps">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <span>Google Maps</span>
+                            </a>
+                            <a href="https://www.instagram.com/" target="_blank" class="social-btn instagram" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://www.facebook.com/" target="_blank" class="social-btn facebook" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="https://www.google.com/search?q=kawiarnia+aromat+warszawa" target="_blank" class="social-btn google" title="Opinie Google">
+                                <i class="fab fa-google"></i>
+                                <span>Opinie Google</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.6489925461086!2d21.01223431591566!3d52.23067197976028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc8ad2e3f0c1%3A0x3b3f1c6b5e3a8c0d!2sWarsaw%2C%20Poland!5e0!3m2!1sen!2spl!4v1234567890123!5m2!1sen!2spl" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-coffee"></i>
+                    <span>Kawiarnia Aromat</span>
+                </div>
+                <p>&copy; 2026 Kawiarnia Aromat. Wszelkie prawa zastrzeżone.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.google.com/" target="_blank"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" class="scroll-to-top" title="Wróć na górę">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h3 data-lang-pl="Menu Kawiarni" data-lang-en="Cafe Menu">Menu Kawiarni</h3>
+                <button id="closePdfModal" class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="pdf-modal-body">
+                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
