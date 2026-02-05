@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>☕ Kawiarnia Aromat - Najlepsza kawa w mieście</title>
+    <title>Kawiarnia Aromat - Najlepsza kawa w mieście</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,11 +26,11 @@
                 <li><a href="#contact" data-lang-pl="Kontakt" data-lang-en="Contact">Kontakt</a></li>
             </ul>
             <div class="language-switcher">
-                <button class="lang-btn active" data-lang="pl">
-                    <img src="https://flagcdn.com/w20/pl.png" alt="Polski"> PL
+                <button type="button" class="lang-btn active" data-lang="pl">
+                    <img src="https://flagcdn.com/w20/pl.png" alt="Polski" width="20" height="15"> PL
                 </button>
-                <button class="lang-btn" data-lang="en">
-                    <img src="https://flagcdn.com/w20/gb.png" alt="English"> EN
+                <button type="button" class="lang-btn" data-lang="en">
+                    <img src="https://flagcdn.com/w20/gb.png" alt="English" width="20" height="15"> EN
                 </button>
             </div>
             <div class="menu-toggle">
@@ -90,7 +91,7 @@
             <div class="menu-content">
                 <p class="menu-intro" data-lang-pl="Odkryj naszą bogatą ofertę kaw, deserów i przekąsek" data-lang-en="Discover our rich offer of coffees, desserts and snacks">Odkryj naszą bogatą ofertę kaw, deserów i przekąsek</p>
                 <div class="menu-pdf-container">
-                    <button id="openMenuBtn" class="btn-menu">
+                    <button type="button" id="openMenuBtn" class="btn-menu">
                         <i class="fas fa-file-pdf"></i> <span data-lang-pl="Zobacz Menu" data-lang-en="View Menu">Zobacz Menu</span>
                     </button>
                 </div>
@@ -258,9 +259,10 @@
                         width="100%" 
                         height="100%" 
                         style="border:0;" 
-                        allowfullscreen="" 
+                        allowfullscreen 
                         loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa lokalizacji kawiarni">
                     </iframe>
                 </div>
             </div>
@@ -284,7 +286,7 @@
         </div>
     </footer>
 
-    <button id="scrollToTop" class="scroll-to-top" title="Wróć na górę">
+    <button type="button" id="scrollToTop" class="scroll-to-top" title="Wróć na górę" aria-label="Wróć na górę">
         <i class="fas fa-arrow-up"></i>
     </button>
 
@@ -292,12 +294,12 @@
         <div class="pdf-modal-content">
             <div class="pdf-modal-header">
                 <h3 data-lang-pl="Menu Kawiarni" data-lang-en="Cafe Menu">Menu Kawiarni</h3>
-                <button id="closePdfModal" class="close-modal">
+                <button type="button" id="closePdfModal" class="close-modal" aria-label="Zamknij">
                     <i class="fas fa-times"></i>
                 </button>
             </div>
             <div class="pdf-modal-body">
-                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+                <iframe id="pdfViewer" src="" title="Menu PDF"></iframe>
             </div>
         </div>
     </div>

@@ -135,22 +135,24 @@ document.querySelectorAll('.social-btn, .footer-social a').forEach(btn => {
 
 const scrollBtn = document.getElementById('scrollToTop');
 
-// Show/hide scroll to top button based on scroll position
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 300) {
-        scrollToTopBtn.classList.add('visible');
-    } else {
-        scrollToTopBtn.classList.remove('visible');
-    }
-});
-
-// Scroll to top when button is clicked
-scrollToTopBtn.addEventListener('click', () => {
-    window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
+if (scrollBtn) {
+    // Show/hide scroll to top button based on scroll position
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            scrollBtn.classList.add('visible');
+        } else {
+            scrollBtn.classList.remove('visible');
+        }
     });
-});
+
+    // Scroll to top when button is clicked
+    scrollBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
 
 // PDF Modal functionality
 const modal = document.getElementById('pdfModal');
@@ -158,30 +160,32 @@ const openBtn = document.getElementById('openMenuBtn');
 const closeBtn = document.getElementById('closePdfModal');
 const viewer = document.getElementById('pdfViewer');
 
-openBtn.addEventListener('click', () => {
-    modal.classList.add('active');
-    viewer.src = 'menu.pdf';
-    document.body.style.overflow = 'hidden';
-});
+if (openBtn && modal && viewer && closeBtn) {
+    openBtn.addEventListener('click', () => {
+        modal.classList.add('active');
+        viewer.src = 'menu.pdf';
+        document.body.style.overflow = 'hidden';
+    });
 
-closeBtn.addEventListener('click', () => {
-    modal.classList.remove('active');
-    viewer.src = '';
-    document.body.style.overflow = 'auto';
-});
-
-modal.addEventListener('click', (e) => {
-    if (e.target === modal) {
+    closeBtn.addEventListener('click', () => {
         modal.classList.remove('active');
         viewer.src = '';
         document.body.style.overflow = 'auto';
-    }
-});
+    });
 
-document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal.classList.contains('active')) {
-        modal.classList.remove('active');
-        viewer.src = '';
-        document.body.style.overflow = 'auto';
-    }
-});
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            modal.classList.remove('active');
+            viewer.src = '';
+            document.body.style.overflow = 'auto';
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+            modal.classList.remove('active');
+            viewer.src = '';
+            document.body.style.overflow = 'auto';
+        }
+    });
+}
